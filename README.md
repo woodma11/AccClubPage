@@ -2,26 +2,9 @@
 
 **Culture • Music • Community**
 
-A website prototype for Farmingdale State College's Afro-Caribbean Club. It gives students a place to discover club events, learn about the organization, explore other cultural clubs, and connect through RamCentral and Instagram.
+Live site: https://woodma11.github.io/AccClubPage/
 
-## Explore the prototype
-
-The prototype is included in this repository. To view it on your computer:
-
-1. Clone the repository and open the project folder:
-
-   ```bash
-   git clone https://github.com/woodma11/AccClubPage.git
-   cd AccClubPage
-   ```
-
-2. Open `index.html` in your browser. On a Mac, you can run:
-
-   ```bash
-   open index.html
-   ```
-
-3. Explore the sections and use the navigation, event, and membership links. An internet connection is needed for the Poppins font and external links.
+A website for Farmingdale State College's Afro-Caribbean Club. It gives students a place to discover club events, learn about the organization, explore other cultural clubs, and connect through RamCentral and Instagram.
 
 ## What's included
 
@@ -38,6 +21,17 @@ The prototype is included in this repository. To view it on your computer:
 - CSS
 - JavaScript
 - [Poppins](https://fonts.google.com/specimen/Poppins) from Google Fonts
+- GitHub Pages for hosting
+
+## Run it locally
+
+```bash
+git clone https://github.com/woodma11/AccClubPage.git
+cd AccClubPage
+open index.html
+```
+
+An internet connection is needed for the Poppins font and external links.
 
 ## Project files
 
@@ -47,17 +41,11 @@ The prototype is included in this repository. To view it on your computer:
 | `src/stylish.css` | Layout, colors, responsive styling, and animations |
 | `src/site.js` | Scroll reveals and announcement controls |
 
-## Content to complete
+## Roadmap
 
-The gallery and parts of the executive board use placeholders. The times, locations, and RamCentral listings for two archived events also need verification. Event information is maintained in the HTML and should be checked against RamCentral when updated.
-
-## Deploy with GitHub Pages
-
-1. Push the site files to your GitHub repository.
-2. On GitHub, open **Settings**, then **Pages**.
-3. Under **Build and deployment**, select **Deploy from a branch**.
-4. Select the branch containing the site (such as `main`) and **/(root)**, then save.
-5. When GitHub displays the published URL, open it and test the site and its links.
+- Fill in the executive board names and event gallery photos (placeholders are still on the live page). The gallery lightbox already works with the event tiles and will show real photos once they are added.
+- Verify the times, locations, and RamCentral listings for two archived events.
+- Keep event information in the `EVENTS` array in `src/site.js` checked against RamCentral when updated. Event status, filters, search, and the next-event countdown update themselves from the dates.
 
 ## Club links
 
