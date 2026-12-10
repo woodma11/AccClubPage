@@ -395,3 +395,46 @@ h3 { font-size: 1.15rem; line-height: 1.3; }
     .reveal-pending:not(:focus-within) { opacity: 1; transform: none; }
     .ticker-toggle { display: none; }
 }
+
+/* Interactive events explorer */
+.scroll-progress{position:fixed;top:0;left:0;height:3px;width:100%;z-index:80}
+.scroll-progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,#ff5da2,#ffc24b,#7c6cff)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.next-event{border-radius:18px;padding:18px 20px;margin-bottom:16px;background:linear-gradient(135deg,#3b1454,#24112d);color:#fff;border:1px solid rgba(255,255,255,.14)}
+.next-event strong{display:block;font-size:20px}
+.next-event .countdown{display:flex;gap:10px;margin-top:10px;flex-wrap:wrap}
+.next-event .countdown span{background:rgba(255,255,255,.12);border-radius:12px;padding:8px 12px;font-weight:700;text-align:center}
+.next-event .countdown b{display:block;font-size:22px;line-height:1}
+.event-tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+.event-filters{display:flex;gap:8px;flex-wrap:wrap}
+.filter-chip{border:1px solid rgba(36,17,45,.25);background:#fff;color:#24112d;border-radius:999px;padding:9px 15px;font-weight:700;cursor:pointer;font-family:inherit}
+.filter-chip.active{background:#24112d;color:#fff}
+.event-search input,.event-sort select{border:1px solid rgba(36,17,45,.25);border-radius:999px;padding:10px 14px;font-family:inherit;font-weight:600;background:#fff;color:#24112d}
+.event-card .event-status{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:4px 10px;margin-bottom:8px}
+.event-status.upcoming{background:#2dd4bf;color:#06251f}
+.event-status.past{background:rgba(36,17,45,.12);color:#24112d}
+.interest-row{display:flex;gap:10px;align-items:center;margin-top:12px;flex-wrap:wrap}
+.interest-btn{border:1px solid rgba(36,17,45,.3);background:#fff;color:#24112d;border-radius:999px;padding:8px 14px;font-weight:800;cursor:pointer;font-family:inherit}
+.interest-btn[aria-pressed="true"]{background:#ff5da2;border-color:#ff5da2;color:#fff}
+.interest-count{font-weight:700;color:rgba(36,17,45,.75);font-size:14px}
+.events-empty{padding:18px;border:1px dashed rgba(36,17,45,.3);border-radius:16px;font-weight:600}
+.gallery-tile{border:none;cursor:pointer;font-family:inherit;color:#fff;border-radius:18px;min-height:180px;padding:18px;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:2px;text-align:left;transition:transform .18s ease}
+.gallery-tile:hover{transform:translateY(-4px) scale(1.01)}
+.gallery-tile span{font-size:26px}
+.gallery-tile strong{font-size:20px}
+.tile-balloon{background:linear-gradient(150deg,#ff5da2,#7c6cff)}
+.tile-bashment{background:linear-gradient(150deg,#ffc24b,#ff7a59)}
+.tile-karaoke{background:linear-gradient(150deg,#2dd4bf,#2563eb)}
+.tile-blind{background:linear-gradient(150deg,#a855f7,#ec4899)}
+.lightbox{position:fixed;inset:0;z-index:90;background:rgba(12,5,20,.92);display:flex;align-items:center;justify-content:center;gap:10px;padding:20px}
+.lightbox[hidden]{display:none}
+.lightbox-figure{max-width:640px;width:100%;text-align:center;color:#fff}
+.lightbox-art{height:320px;border-radius:20px;display:grid;place-items:center;font-size:64px;background:linear-gradient(150deg,#ff5da2,#7c6cff);margin-bottom:14px}
+.lightbox-close,.lightbox-nav{border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;border-radius:50%;width:46px;height:46px;font-size:24px;cursor:pointer;flex:none}
+.lightbox-close{position:absolute;top:16px;right:16px}
+.back-top{position:fixed;right:16px;bottom:16px;z-index:70;width:46px;height:46px;border-radius:50%;border:none;background:#24112d;color:#fff;font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .2s ease}
+.back-top.show{opacity:1;pointer-events:auto}
+.board-card{transition:transform .18s ease}
+.board-card:hover{transform:translateY(-4px)}
+:focus-visible{outline:3px solid #ff5da2;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.gallery-tile,.board-card{transition:none}}
